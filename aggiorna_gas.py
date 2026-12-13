@@ -226,6 +226,45 @@ def tabelle_arera():
     return pd.concat(righe, ignore_index=True) if righe else pd.DataFrame()
 
 
+def gas_diversi():
+    """Distributori di GPL e aria propanata in rete, per regione (ARERA, opzioni tariffarie gas diversi)."""
+    righe = []
+    for delibera, pagina in FONTI.get("arera_delibere_gas_diversi", {}).items():
+        try:
+            html = scarica(pagina).text
+        except Exception as e:  # noqa: BLE001
+            print(f"{delibera}: pagina non raggiungibile ({e})")
+            continue
+        for href in sorted(set(re.findall(r'href="([^"]+\.xlsx)"', html, flags=re.I))):
+            contenuto = scarica(urljoin(pagina, href)).content
+            for foglio in pd.ExcelFile(io.BytesIO(contenuto)).sheet_names:
+                grezzo = pd.read_excel(io.BytesIO(contenuto), sheet_name=foglio, header=None, dtype=str,
+                                       keep_default_na=False, na_values=[""])
+                titolo = " ".join(str(x) for x in grezzo.iloc[:3, 0].dropna())
+                if "diversi dal naturale" not in titolo.lower():
+                    continue
+                for i in range(min(15, len(grezzo))):
+                    valori = [norm(x) for x in grezzo.iloc[i].dropna()]
+                    if "DISTRIBUTORE" in valori and "REGIONE" in valori:
+                        df = grezzo.iloc[i + 1:].copy()
+                        df.columns = [norm(c) for c in grezzo.iloc[i]]
+                        df = df.rename(columns={"ID ARERA": "id_arera_distributore", "DISTRIBUTORE": "distributore",
+                                                "REGIONE": "regione", "GAS DISTRIBUITO": "gas_distribuito"})
+                        df = df[["id_arera_distributore", "distributore", "regione", "gas_distribuito"]].dropna(
+                            subset=["distributore"])
+                        anno = re.search(r"anno (\d{4})", titolo, flags=re.I)
+                        df["anno"] = anno.group(1) if anno else ""
+                        df["gas"] = df["gas_distribuito"].map(tipo_gas)
+                        df["delibera"] = delibera
+                        righe.append(df)
+                        break
+    if righe:
+        out = pd.concat(righe, ignore_index=True).drop_duplicates()
+        out.to_csv(DATI / "distributori_gas_diversi.csv", index=False)
+        print(f"Gas diversi: {len(out)} righe distributore-regione")
+        print(out.groupby(["regione", "gas"]).size().to_string())
+
+
 def main():
     comuni = comuni_istat()
     loc = tabelle_arera()
@@ -272,6 +311,8 @@ def main():
     print(f"Località: {len(loc)} righe, non abbinate: {len(non_abb)}")
     print(f"Comuni {ultimo}: con rete {int((tutti['rete_gas'] == 'si').sum())} su {len(tutti)}")
     print(loc["gas_distribuito"].value_counts().to_string())
+
+    gas_diversi()
 
     # civici non metanizzati del Comune di Milano
     try:

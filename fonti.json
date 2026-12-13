@@ -5,5 +5,8 @@
   },
   "istat_comuni": "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv",
   "istat_comuni_riserva": "https://raw.githubusercontent.com/addisfederico-web/istat-portale/main/dati/comuni/comuni_italiani.csv",
-  "milano_civici_non_metanizzati": "https://dati.comune.milano.it/dataset/8da5a672-c5c8-4c96-a083-f10fb4270fe2/resource/1f2c6999-3532-4065-98fc-1fb6f722eaea/download/ds924_civici-non-metanizzati__coord.csv"
+  "milano_civici_non_metanizzati": "https://dati.comune.milano.it/dataset/8da5a672-c5c8-4c96-a083-f10fb4270fe2/resource/1f2c6999-3532-4065-98fc-1fb6f722eaea/download/ds924_civici-non-metanizzati__coord.csv",
+  "arera_delibere_gas_diversi": {
+    "574-2025": "https://www.arera.it/atti-e-provvedimenti/dettaglio/25/574-25"
+  }
 }
