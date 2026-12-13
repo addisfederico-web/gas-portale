@@ -8,4 +8,25 @@ Comuni 2026: con rete 6797 su 7896
 gas_distribuito
 GAS NATURALE                                            15109
 GAS NATURALE DA GNL O DA  CARRO BOMBOLAIO ASSIMILATO      238
+Gas diversi: 58 righe distributore-regione
+regione                gas           
+ABRUZZO                gpl               5
+CALABRIA               gpl               1
+CAMPANIA               gpl               1
+EMILIA-ROMAGNA         gpl               7
+FRIULI-VENEZIA GIULIA  aria_propanata    1
+                       gpl               1
+LAZIO                  gpl               7
+LIGURIA                gpl               6
+LOMBARDIA              altro             2
+                       aria_propanata    1
+                       gpl               4
+MARCHE                 gpl               1
+PIEMONTE               gpl               2
+SARDEGNA               aria_propanata    2
+                       gpl               1
+TOSCANA                gpl               8
+TRENTINO-ALTO ADIGE    gpl               1
+UMBRIA                 gpl               5
+VENETO                 gpl               2
 Milano: 366 civici non metanizzati
