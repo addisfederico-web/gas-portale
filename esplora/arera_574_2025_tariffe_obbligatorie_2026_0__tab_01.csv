@@ -1,0 +1,38 @@
+Tabella 1,,,,,,,,,,,,,
+Tariffa obbligatoria per l'anno 2026,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+ZonaTariffaria,"t1 (cot)
+(euro/PDR)","t1 (dis) G4..G6
+(euro/PDR)","t1 (dis) G10..G40
+(euro/PDR)","t1 (dis) oltre G40
+(euro/PDR)","t1 (mis) G4..G6
+(euro/PDR)","t1 (mis) G10..G40
+(euro/PDR)","t1 (mis) oltre G40
+(euro/PDR)","da
+smc/anno","a
+smc/anno","t3 (dis)
+(centesimi di euro/smc)","ST
+(euro/PDR)","VR
+(euro/PDR)","CE
+(euro/PDR)"
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,0,120,0,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,121,480,10.7315,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,481,1560,9.8223,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,1561,5000,9.8636,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,5001,80000,7.3701,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,80001,200000,3.7333,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,200001,1000000,1.8322,-0.23,0.07,
+"AMBITO NORD OCCIDENTALE (Valle d'Aosta, Piemonte e Liguria)",2.01,49.52,375.6,726.93,29.23,210.52,405.84,1000001,,0.5097,-0.23,0.07,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,0,120,0,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,121,480,7.9367,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,481,1560,7.2643,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,1561,5000,7.2949,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,5001,80000,5.4508,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,80001,200000,2.761,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,200001,1000000,1.3551,-0.35,-0.01,
+"AMBITO NORD ORIENTALE (Lombardia, Trentino, Veneto, Friuli ed Emilia)",2.01,40.26,295.72,604.12,27.33,189.98,386.34,1000001,,0.377,-0.35,-0.01,
+"AMBITO CENTRALE (Toscana, Umbria e Marche)",2.01,44.77,323.58,666.35,26.81,183.2,375.46,0,120,0,0,0,
+"AMBITO CENTRALE (Toscana, Umbria e Marche)",2.01,44.77,323.58,666.35,26.81,183.2,375.46,121,480,11.1183,0,0,
+"AMBITO CENTRALE (Toscana, Umbria e Marche)",2.01,44.77,323.58,666.35,26.81,183.2,375.46,481,1560,10.1763,0,0,
+"AMBITO CENTRALE (Toscana, Umbria e Marche)",2.01,44.77,323.58,666.35,26.81,183.2,375.46,1561,5000,10.2191,0,0,
+"AMBITO CENTRALE (Toscana, Umbria e Marche)",2.01,44.77,323.58,666.35,26.81,183.2,375.46,5001,80000,7.6358,0,0,
